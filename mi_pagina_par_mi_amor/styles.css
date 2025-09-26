@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffaf0;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 70px;
+  background: #ff4c29;
+  color: white;
+}
+
+header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px;
+  background: url('fondo.jpg') no-repeat center/cover;
+  color:#313030;
+}
+
+.hero img {
+  width: 300px;
+}
+
+.cards {
+  padding: 70px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 200px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.arcos {
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.arcos img {
+  width: 500px;
+  border-radius: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 50px;
+  background: #222;
+  color: white;
+}
